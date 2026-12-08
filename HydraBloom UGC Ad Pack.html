@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HydraBloom UGC Ad Pack</title>
+<meta name="claude:search" content="An interactive showcase of an AI-generated UGC ad content pack for a sample Vitamin C face serum brand. Visitors filter 15 scroll-stopping hooks by trigger, play five short-form ad scripts scene by scene in a phone preview, copy platform captions for Instagram, Facebook and YouTube Shorts, and review the prompt system behind it. Fresh citrus orange and deep teal styling, like a creative agency campaign deck or ad library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: campaign deck for a citrus skincare brand. Deep teal ink, citrus orange accent, sunny yellow highlight on warm white. Modular board layout with chips and phone preview. */
+:root{--bg:#fbf8f2;--surface:#ffffff;--tint:#fff1df;--ink:#0f3b3a;--muted:#55706d;--accent:#ea6a14;--accent-ink:#ffffff;--sun:#ffc93c;--line:#e7e0d3;--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1d1c;--surface:#12292a;--tint:#2a2117;--ink:#eaf4f1;--muted:#9fbab5;--accent:#ff8a3d;--accent-ink:#0b1d1c;--sun:#ffd25e;--line:#23403f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1d1c;--surface:#12292a;--tint:#2a2117;--ink:#eaf4f1;--muted:#9fbab5;--accent:#ff8a3d;--accent-ink:#0b1d1c;--sun:#ffd25e;--line:#23403f;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}h2{font-size:clamp(30px,4vw,46px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}section{padding:84px 0}.eyebrow{font:700 12.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}.lead{color:var(--muted);max-width:60ch;margin:14px 0 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px}.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font:500 14px var(--body);cursor:pointer}.chip[aria-pressed="true"],.chip[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.copy{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;font:700 12.5px var(--body);cursor:pointer;white-space:nowrap}.copy.ok{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--display);color:var(--ink);text-decoration:none}.logo i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--sun),var(--accent));display:block}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}.nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}.nav ul a:hover{color:var(--accent)}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 12px;background:var(--tint);color:var(--accent)}
+@media (max-width:900px){.nav ul{display:none}}
+</style>
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>HydraBloom</a>
+    <ul><li><a href="#system">Prompt system</a></li><li><a href="#insights">Insights</a></li><li><a href="#hooks">Hooks</a></li><li><a href="#scripts">Scripts</a></li><li><a href="#platforms">Platforms</a></li><li><a href="#ctas">CTAs</a></li></ul>
+    <span class="tag">UGC Ad Pack</span>
+  </nav>
+</header>
+
+<style>
+.hero{padding:64px 0 72px}.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,76px)}.hero h1 mark{background:linear-gradient(transparent 58%,var(--sun) 58%);color:inherit;padding:0 4px}
+.hero .lead{font-size:18.5px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}.stats div{padding:16px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}.stats b{display:block;font:800 34px/1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}.stats span{font-size:13.5px;color:var(--muted)}
+.brief{padding:26px}.brief h3{font-size:22px;margin-bottom:4px}.brief .s{font-size:13px;color:var(--muted);margin:0 0 16px}
+.brief dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:0;font-size:15px}.brief dt{color:var(--muted)}.brief dd{margin:0;font-weight:500}
+.bottle{display:flex;align-items:center;gap:16px;margin-bottom:18px}.bottle svg{width:54px;height:84px;flex:none}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Future Interns · Prompt Engineering · Task 2</p>
+      <h1>A complete <mark>UGC ad pack</mark>, built with structured prompts</h1>
+      <p class="lead">Scroll-stopping hooks, ready-to-shoot scripts and platform captions for a Vitamin C face serum. Every piece came from a six-step prompt system designed for conversion, not generic content.</p>
+      <div class="stats">
+        <div><b>15</b><span>hooks, 5 triggers</span></div>
+        <div><b>5</b><span>timed scripts</span></div>
+        <div><b>3</b><span>platforms</span></div>
+        <div><b>8</b><span>CTA variations</span></div>
+      </div>
+    </div>
+    <aside class="card brief" aria-label="Product brief">
+      <div class="bottle">
+        <svg viewBox="0 0 54 84" aria-hidden="true"><rect x="19" y="2" width="16" height="10" rx="3" fill="var(--ink)"/><rect x="15" y="11" width="24" height="8" rx="2" fill="var(--ink)" opacity=".8"/><rect x="7" y="19" width="40" height="62" rx="12" fill="var(--accent)"/><rect x="13" y="38" width="28" height="22" rx="4" fill="var(--bg)" opacity=".92"/><circle cx="27" cy="49" r="5" fill="var(--sun)"/></svg>
+        <div><h3>HydraBloom Vitamin C Serum</h3><p class="s">Sample D2C brand created for this task</p></div>
+      </div>
+      <dl>
+        <dt>Price</dt><dd>₹599 · 30 ml</dd>
+        <dt>Audience</dt><dd>18–32, students &amp; working professionals, skincare beginners</dd>
+        <dt>Benefits</dt><dd>Lightweight, non-sticky, helps brighten dull skin, made for humid weather</dd>
+        <dt>Tone</dt><dd>Friendly, honest "big-sister advice"</dd>
+        <dt>Goal</dt><dd>Purchase via website &amp; Instagram shop</dd>
+        <dt>Never claim</dt><dd>Medical results, fixed timelines, "removes dark spots"</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<style>
+.system{background:var(--ink);color:#eaf4f1}.system .lead{color:#b5cdc8}.system .eyebrow{color:var(--sun)}
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px;padding:0;list-style:none;counter-reset:f}
+.flow li{counter-increment:f;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px;position:relative}
+.flow li::before{content:counter(f,decimal-leading-zero);display:block;font:800 26px var(--display);color:var(--sun);margin-bottom:10px}
+.flow h3{font-size:18px;margin-bottom:6px;color:#fff}.flow p{margin:0;font-size:14px;color:#b5cdc8}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.tech span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:13.5px;color:#eaf4f1}
+@media (max-width:1000px){.flow{grid-template-columns:repeat(3,1fr)}}@media (max-width:600px){.flow{grid-template-columns:1fr}}
+</style>
+<section class="system" id="system">
+  <div class="wrap">
+    <p class="eyebrow">How it was made</p>
+    <h2 style="color:#fff">A six-step prompt system</h2>
+    <p class="lead">One giant prompt gave TV-commercial copy with risky claims. Splitting the job into steps, each with its own rules, gave ads that sound like real people.</p>
+    <ol class="flow">
+      <li><h3>Brief</h3><p>Locks product, audience, tone and banned claims.</p></li>
+      <li><h3>Insights</h3><p>Pain points, desires, objections, real customer phrases.</p></li>
+      <li><h3>Hooks</h3><p>15 openers across 5 triggers, under 3 seconds each.</p></li>
+      <li><h3>Scripts</h3><p>5 formats as timed, shootable scene tables.</p></li>
+      <li><h3>Platforms</h3><p>Reels, Facebook and Shorts versions with captions.</p></li>
+      <li><h3>Check</h3><p>CTA variations plus a brand-voice and claims audit.</p></li>
+    </ol>
+    <div class="tech"><span>Role prompting</span><span>Insight-first workflow</span><span>Problem → Solution → CTA</span><span>Timed scene tables</span><span>Platform constraints</span><span>Claims checklist</span></div>
+  </div>
+</section>
+
+<style>
+.ins{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.ins .card{padding:24px}.ins h3{font-size:20px;display:flex;align-items:center;gap:10px;margin-bottom:14px}.ins h3 i{width:12px;height:12px;border-radius:50%;display:block}
+.ins ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}.ins li{font-size:15px;padding-left:14px;border-left:2px solid var(--line)}
+.personas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}.personas .card{padding:20px;display:flex;gap:14px;align-items:center}
+.av{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:800 19px var(--display);background:var(--tint);color:var(--accent);flex:none}.personas b{display:block}.personas span{font-size:14px;color:var(--muted)}
+.phr{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.phr span{background:var(--tint);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px}
+@media (max-width:900px){.ins,.personas{grid-template-columns:1fr}}
+</style>
+<section id="insights">
+  <div class="wrap">
+    <p class="eyebrow">Step 2 · Audience insights</p>
+    <h2>Written in the customer's own words</h2>
+    <div class="ins">
+      <div class="card"><h3><i style="background:var(--accent)"></i>Pain points</h3><ul><li>"My skin looks dull even after 8 hours of sleep."</li><li>"Every serum feels sticky in this humidity."</li><li>"All these ingredients are confusing."</li><li>"Good serums are too expensive for students."</li><li>"I get tanned just commuting."</li></ul></div>
+      <div class="card"><h3><i style="background:var(--sun)"></i>Desires</h3><ul><li>Fresh, glowing skin without heavy makeup</li><li>A routine under 5 minutes</li><li>Products made for Indian weather</li><li>Affordable but trustworthy skincare</li><li>Confidence on video calls and in photos</li></ul></div>
+      <div class="card"><h3><i style="background:var(--ink)"></i>Objections</h3><ul><li>"Vitamin C serums go bad quickly."</li><li>"Will it break me out?"</li><li>"Influencers promote everything."</li><li>"Is ₹599 for 30 ml worth it?"</li><li>"I'll forget to use it daily."</li></ul></div>
+    </div>
+    <div class="personas">
+      <div class="card"><span class="av">A</span><div><b>Ananya, 21</b><span>College student in Pune, on a budget</span></div></div>
+      <div class="card"><span class="av">R</span><div><b>Rohit, 27</b><span>IT professional in Hyderabad, long commute</span></div></div>
+      <div class="card"><span class="av">M</span><div><b>Meera, 31</b><span>Working mom in Delhi, 3 minutes for skincare</span></div></div>
+    </div>
+    <div class="phr" aria-label="Customer phrases"><span>absorbs so fast</span><span>not sticky at all</span><span>my skin looks fresher</span><span>finally something for humid weather</span><span>my 2-minute routine</span><span>friends asked what I'm using</span><span>worth it for the price</span></div>
+  </div>
+</section>
+
+<style>
+.hooks{background:var(--tint)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.h-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.hook{padding:20px;display:flex;flex-direction:column;gap:12px}.hook .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.trig{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}.num{font:800 14px var(--display);color:var(--muted)}
+.hook q{font:600 19px/1.35 var(--display);quotes:"“" "”"}.hook .ost{font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px dashed var(--line);padding-top:12px}.hook .ost b{color:var(--ink);background:var(--sun);padding:1px 6px;border-radius:4px;color:#0f3b3a}
+.best{outline:2px solid var(--accent);outline-offset:-2px}.best-tag{font-size:11.5px;font-weight:700;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:3px 9px}
+@media (max-width:960px){.h-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.h-grid{grid-template-columns:1fr}}
+</style>
+<section class="hooks" id="hooks">
+  <div class="wrap">
+    <p class="eyebrow">Step 3 · Hook library</p>
+    <h2>15 scroll-stopping hooks</h2>
+    <p class="lead">Each hook is under 12 words and can be said in under 3 seconds. Outlined hooks are the first A/B test: one each from pain, contrarian and result.</p>
+    <div class="filters" role="group" aria-label="Filter hooks by trigger" id="filters"></div>
+    <div class="h-grid" id="hookGrid"></div>
+  </div>
+</section>
+
+<style>
+.s-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.studio{display:grid;grid-template-columns:300px 1fr;gap:36px;margin-top:28px;align-items:start}
+.phone{width:280px;aspect-ratio:9/18.5;border-radius:40px;background:#111;padding:10px;box-shadow:0 30px 60px -30px rgba(15,59,58,.6);position:sticky;top:96px}
+.screen{width:100%;height:100%;border-radius:31px;overflow:hidden;position:relative;background:linear-gradient(170deg,#ffb86b,#ea6a14 45%,#0f3b3a);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:22px 16px}
+.screen .bar{display:flex;gap:4px}.screen .bar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden;display:block}.screen .bar i.on{background:#fff}
+.screen .shot{font-size:12.5px;opacity:.9;background:rgba(0,0,0,.25);border-radius:10px;padding:8px 10px;margin-top:12px}
+.screen .ost{align-self:center;text-align:center;font:800 22px/1.15 var(--display);background:#fff;color:#0f3b3a;padding:8px 14px;border-radius:10px;transform:rotate(-2deg);max-width:92%}
+.screen .vo{font-size:13.5px;line-height:1.45;background:rgba(0,0,0,.45);border-radius:12px;padding:10px 12px}
+.screen .side{position:absolute;right:10px;bottom:120px;display:grid;gap:14px;font-size:18px;text-align:center}
+.ctrl{display:flex;gap:8px;margin-top:14px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font:700 14.5px var(--body);border:1.5px solid var(--accent);cursor:pointer;background:var(--accent);color:var(--accent-ink)}.btn.s{background:transparent;color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}.meta span{font-size:13.5px;background:var(--tint);border-radius:999px;padding:5px 12px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14.5px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--bg)}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--tint)}tbody tr.on{background:var(--tint);box-shadow:inset 4px 0 0 var(--accent)}td:first-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.notes{margin-top:16px;padding:16px 18px;border-radius:16px;background:var(--surface);border:1px dashed var(--line);font-size:14.5px}
+@media (max-width:900px){.studio{grid-template-columns:1fr}.phone{position:static;margin:0 auto}}
+</style>
+<section id="scripts">
+  <div class="wrap">
+    <p class="eyebrow">Step 4 · Script studio</p>
+    <h2>5 UGC scripts, ready to shoot</h2>
+    <p class="lead">Pick a format, then press Play to preview it scene by scene, or click any row in the table to jump to that moment.</p>
+    <div class="s-tabs" role="tablist" aria-label="Scripts" id="sTabs"></div>
+    <div class="studio">
+      <div>
+        <div class="phone" aria-live="polite">
+          <div class="screen" id="screen">
+            <div><div class="bar" id="bar"></div><div class="shot" id="shot"></div></div>
+            <div class="ost" id="ost"></div>
+            <div class="side" aria-hidden="true"><span>♡</span><span>💬</span><span>↗</span></div>
+            <div class="vo" id="vo"></div>
+          </div>
+        </div>
+        <div class="ctrl"><button class="btn" id="play" type="button">▶ Play</button><button class="btn s" id="restart" type="button">↺ Restart</button></div>
+      </div>
+      <div>
+        <h3 id="sTitle" style="font-size:28px"></h3>
+        <div class="meta" id="sMeta"></div>
+        <div class="tbl"><table><thead><tr><th>Time</th><th>Visual / shot</th><th>Voiceover</th><th>On-screen text</th></tr></thead><tbody id="sBody"></tbody></table></div>
+        <div class="notes" id="sNotes"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.platforms{background:var(--tint)}
+.p-wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;margin-top:24px}
+.p-wrap .card{padding:24px}.p-wrap h3{font-size:20px;margin-bottom:10px}
+.cap{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px;background:var(--bg)}.cap .h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}.cap p{margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:13px;color:var(--accent);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.kv{display:grid;gap:14px;margin:0}.kv dt{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.kv dd{margin:2px 0 0}
+@media (max-width:900px){.p-wrap{grid-template-columns:1fr}}
+</style>
+<section class="platforms" id="platforms">
+  <div class="wrap">
+    <p class="eyebrow">Step 5 · Platform adapter</p>
+    <h2>One pack, three platforms</h2>
+    <div class="s-tabs" role="tablist" aria-label="Platforms" id="pTabs"></div>
+    <div class="p-wrap" id="pBody"></div>
+  </div>
+</section>
+
+<style>
+.c-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:36px}
+.cta-list{display:grid;gap:10px;padding:22px}.cta{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.cta small{display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}.cta span{font-weight:500}
+.audit{padding:22px}.audit h3{font-size:20px;margin-bottom:12px}.audit ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.audit li{display:flex;gap:10px;font-size:15px}.audit li b{color:#1d8a5b}
+.fix{margin-top:16px;padding:14px;border-radius:14px;background:var(--tint);font-size:14.5px}
+@media (max-width:900px){.c-grid{grid-template-columns:1fr}}
+</style>
+<section id="ctas">
+  <div class="wrap">
+    <p class="eyebrow">Step 6 · CTAs &amp; compliance</p>
+    <h2>8 CTAs and an honesty check</h2>
+    <div class="c-grid">
+      <div class="card cta-list" id="ctaList"></div>
+      <div class="card audit">
+        <h3>Brand-voice &amp; claims audit</h3>
+        <ul>
+          <li><b>✓</b>Hook lands in the first 2–3 seconds in all 5 scripts</li>
+          <li><b>✓</b>One clear CTA per script</li>
+          <li><b>✓</b>Sounds human: fillers, Hinglish, an honest "con"</li>
+          <li><b>✓</b>Matches the friendly, honest brand tone</li>
+          <li><b>✓</b>No medical, guaranteed or exaggerated claims</li>
+          <li><b>✓</b>Price or offer mentioned once</li>
+        </ul>
+        <div class="fix"><b>Fix applied:</b> Script A changed "in 7 days" to "a few weeks in", and "removes dark spots" became "skin looks fresher".</div>
+        <p style="font-size:13px;color:var(--muted);margin:12px 0 0">Offer and urgency CTAs are used only when a real offer or end date exists.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tone{background:var(--ink);color:#eaf4f1}.tone .eyebrow{color:var(--sun)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.t-grid article{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.t-grid .k{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sun)}.t-grid h3{font-size:22px;color:#fff}
+.t-grid q{font:600 18px/1.35 var(--display);color:#fff}.t-grid p{margin:0;color:#b5cdc8;font-size:15px}.t-grid .why{margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.15);font-size:14px}
+@media (max-width:900px){.t-grid{grid-template-columns:1fr}}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer a{color:var(--accent)}
+</style>
+<section class="tone" id="tone">
+  <div class="wrap">
+    <p class="eyebrow">Brand-type adapter</p>
+    <h2 style="color:#fff">Same system, three other brands</h2>
+    <div class="t-grid">
+      <article><span class="k">Local business</span><h3>Sharma Ji's Bakery, Lucknow</h3><q>Lucknow, aapne yeh bakery try ki ya nahi?</q><p>Fresh bakes every morning, a hot paneer puff for ₹30, and the shop location pinned on screen.</p><p class="why"><b style="color:#fff">Goal: footfall.</b> Regional language, community feel, location-first CTA.</p></article>
+      <article><span class="k">SaaS</span><h3>InvoiceEase for freelancers</h3><q>I used to spend 3 hours a month making invoices. Now it's 10 minutes.</q><p>A screen-recorded demo: pick a client, add hours, GST is calculated and reminders go out automatically.</p><p class="why"><b style="color:#fff">Goal: free trial.</b> Demo-first, time and money saved.</p></article>
+      <article><span class="k">Creator brand</span><h3>Doodle with Riya</h3><q>You can't draw? I said the same thing 1 year ago.</q><p>A progress time-lapse from month 1 to today, then a beginner course needing only pen and paper.</p><p class="why"><b style="color:#fff">Goal: join the course.</b> Personal story, the creator is the product.</p></article>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>HydraBloom is a sample brand created for Future Interns Prompt Engineering Task 2. All content was generated with structured prompts.</span><span>Prompts &amp; outputs: GitHub repo FUTURE_PE_02</span></div></footer>
+
+<script>
+const HOOKS=[["Curiosity","I didn't expect a ₹599 serum to replace three of my products.","₹599 vs my whole shelf?"],["Curiosity","Okay, nobody told me THIS about Vitamin C serums…","The Vitamin C mistake 😳"],["Curiosity","My friend asked if I got a facial. I didn't.","No facial. Just this."],["Relatable pain","If your skin looks tired even after sleeping, watch this.","Tired skin? Same.",1],["Relatable pain","Humid weather plus sticky serums? Absolutely not.","Sticky serum = NO"],["Relatable pain","College commute ne meri skin ka glow le liya.","Commute ruined my skin"],["Contrarian","Stop buying 10-step skincare. You need like three things.","You don't need 10 steps",1],["Contrarian","Expensive serums aren't always better. Here's what I use.","Price ≠ results"],["Contrarian","I was using Vitamin C wrong for two years.","I did it wrong 🙃"],["Social proof","This is the serum my entire hostel floor is borrowing.","Hostel's fav serum"],["Social proof","Everyone in my office asked what I changed.","\"What did you change?\""],["Social proof","I read 200 reviews before buying this. Here's my honest take.","Honest review, no filter"],["Result","Day 1 versus week 4 of my morning routine.","Day 1 → Week 4",1],["Result","My 2-minute routine for fresh skin before work.","2-min glow routine"],["Result","No filter, no makeup — this is my skin now.","0% filter"]];
+const SCRIPTS=[
+{k:"A",name:"Tired Skin Fix",fmt:"Problem → Solution → CTA",who:"Rohit, 27",len:"~30s",notes:"Office casual clothes, morning light, calm and genuine energy. CTA: \"Link's right here, try it.\"",sc:[[0,3,"Close-up selfie, natural light, slightly tired look","If your skin looks tired even after sleeping, watch this.","Tired skin? Same."],[3,9,"Walking to car / metro, wiping sweat","Long commute, sun, pollution… my face just looked dull every single day.","The daily struggle"],[9,17,"Holds the bottle, applies 3 drops","So I added this Vitamin C serum to my morning. Three drops, it absorbs in like ten seconds. Zero stickiness.","3 drops · 10 sec"],[17,24,"Mirror shot a few weeks later, smiling","A few weeks in, my skin honestly looks fresher. Even my teammate noticed.","Fresher. No filter."],[24,30,"Product in hand toward camera","It's ₹599 and made for our weather. Link's right here, try it.","Tap to shop 👇"]]},
+{k:"B",name:"Honest Review",fmt:"Testimonial",who:"Ananya, 21",len:"~35s",notes:"Including one small \"con\" makes the review more believable. CTA: \"Link in bio.\"",sc:[[0,3,"Sitting on hostel bed, holding bottle","I read 200 reviews before buying this. Here's my honest take.","Honest review"],[3,10,"Shows packaging, texture on hand","Okay so, texture. Super light, kind of watery. Doesn't feel heavy at all.","✅ Lightweight"],[10,17,"Applies on face","I have combination skin and it didn't break me out. Patch test first though, always.","✅ No breakouts (for me)"],[17,25,"Points at the bottle","Only thing: keep it away from sunlight so it stays fresh. Small thing.","⚠️ Store in shade"],[25,35,"Smiles at camera","For ₹599? Totally worth it on a student budget. I'm repurchasing. Link in bio.","9/10 · Link in bio"]]},
+{k:"C",name:"My Morning Routine",fmt:"Before vs after routine",who:"Meera, 31",len:"~25s",notes:"Fast cuts, real bathroom; background noise is fine and feels real. CTA in caption: \"Shop the serum, link in bio.\"",sc:[[0,3,"Phone timer shows 2:00","My 2-minute routine for fresh skin before work.","2-min routine ⏱️"],[3,8,"Washing face","Step one, gentle face wash.","1. Cleanse"],[8,14,"3 drops of serum","Step two, three drops of HydraBloom Vitamin C. Pat it in.","2. Vitamin C serum"],[14,19,"Sunscreen","Step three, sunscreen. Non-negotiable.","3. SPF"],[19,25,"Grabs bag, timer at 1:48","Done. Under two minutes, and I look awake. That's it.","Done in 1:48 ✅"]]},
+{k:"D",name:"Vitamin C Myths",fmt:"Myth-buster",who:"Skincare beginners",len:"~35s",notes:"Educational tone, quick text animations. CTA: \"Save this + shop below.\"",sc:[[0,3,"Creator shakes head","I was using Vitamin C wrong for two years.","I did it wrong 🙃"],[3,11,"Text pops: MYTH 1","Myth one: more drops means better results. Nope, three drops is enough.","Myth 1 ❌ more = better"],[11,19,"Text pops: MYTH 2","Myth two: it's only for night. You can use it in the morning, just wear sunscreen after.","Myth 2 ❌ night only"],[19,27,"Text pops: MYTH 3, shows bottle","Myth three: all serums feel sticky. This one from HydraBloom literally disappears into your skin.","Myth 3 ❌ always sticky"],[27,35,"Holds bottle to camera","Save this, and if you want the one I use, it's linked below.","Save + shop 👇"]]},
+{k:"E",name:"GRWM for a Day Out",fmt:"Day-in-my-life",who:"Ananya, 21",len:"~30s",notes:"Upbeat trending audio, warm colour grade. CTA: \"Link below.\"",sc:[[0,3,"Final look first, friends in background","My friend asked if I got a facial. I didn't.","No facial. Just this."],[3,10,"Rewind to morning, getting ready","Get ready with me for brunch with the girls.","GRWM ☀️"],[10,18,"Serum application close-up","Skin prep is just this serum and sunscreen. Makes my skin look fresh, so I need less makeup.","Skin prep = 2 steps"],[18,25,"Light makeup, outfit","Little kajal, lip tint, done.","Minimal makeup"],[25,30,"At cafe with friends, shows bottle","HydraBloom, ₹599. You're welcome. Link below.","Link below 💛"]]}];
+const PLAT=[
+{name:"Instagram Reels",fmt:"9:16, 15–30s, trending audio low under voiceover, captions burned in.",place:"Shop product tag, link sticker in Stories, pinned comment.",short:"Tired skin → fresh skin in a 2-minute routine ✨ Link in bio 💛",story:"I used to think glowing skin needed 10 products and a big budget. Turns out I just needed a lightweight Vitamin C serum that doesn't turn sticky in this humidity. 3 drops every morning + sunscreen. That's it. HydraBloom, ₹599. Link in bio if you want to try it 🌼",tags:"#skincareindia #vitamincserum #glowingskin #skincareroutine #affordableskincare #morningroutine #indianskincare #grwm #skincaretips #dullskin #studentbudget #hydrabloom"},
+{name:"Facebook",fmt:"4:5 for feed, 9:16 for Reels, 20–40s. Many watch on mute, so captions are essential.",place:"\"Shop Now\" ad button; repeat the CTA in the caption's first line.",short:"A Vitamin C serum made for Indian weather: light, non-sticky, ₹599. 👉 Shop now",story:"Busy mornings, long commutes and humid weather can leave skin looking dull. Customers like HydraBloom Vitamin C Serum because it's light, quick to use and fits a 2-minute routine. Try it today.",tags:"#skincare #vitaminc #glowingskin #skincareindia #hydrabloom"},
+{name:"YouTube Shorts",fmt:"9:16, under 45s, hook in the first second; the title matters.",place:"Related product link, pinned comment, verbal CTA in the last 3 seconds.",short:"I Was Using Vitamin C WRONG for 2 Years 😳 #shorts",story:"3 Vitamin C myths every beginner believes, plus the lightweight serum I use for humid weather. Shop HydraBloom: [link]",tags:"#shorts #skincare #vitaminc #skincaretips #skincareindia"}];
+const CTAS=[["Soft","Curious? Check it out, link in bio."],["Soft","Save this for your next skincare order."],["Direct","Tap the link and grab yours for ₹599."],["Direct","Shop HydraBloom now."],["Offer","Use code GLOW10 for 10% off your first order."],["Offer","Free shipping on your first bottle, today."],["Urgency (honest)","The festive offer ends Sunday. Don't miss it."],["Urgency (honest)","Order today, delivered in 3 days for tomorrow's routine."]];
+
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function copyBtn(text){return `<button class="copy" type="button" data-copy="${esc(text)}">Copy</button>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;
+  const done=()=>{b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1400)};
+  try{navigator.clipboard.writeText(b.dataset.copy).then(done,()=>{b.textContent='Select & copy'})}catch(err){b.textContent='Select & copy'}});
+
+// Hooks
+const trigs=["All",...new Set(HOOKS.map(h=>h[0]))];let tf="All";
+function drawHooks(){$('filters').innerHTML=trigs.map(t=>`<button class="chip" type="button" aria-pressed="${t===tf}" data-t="${t}">${t}</button>`).join('');
+  $('hookGrid').innerHTML=HOOKS.map((h,i)=>[h,i]).filter(([h])=>tf==="All"||h[0]===tf).map(([h,i])=>`<article class="card hook${h[3]?' best':''}"><div class="top"><span class="trig">${h[0]}</span>${h[3]?'<span class="best-tag">Test first</span>':`<span class="num">#${i+1}</span>`}</div><q>${esc(h[1])}</q><div class="ost"><span>On-screen: <b>${esc(h[2])}</b></span>${copyBtn(h[1])}</div></article>`).join('')}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){tf=b.dataset.t;drawHooks()}});drawHooks();
+
+// Scripts
+let si=0,sc=0,timer=null;
+function fmtT(a,b){return `${a}–${b}s`}
+function drawTabs(){$('sTabs').innerHTML=SCRIPTS.map((s,i)=>`<button class="chip" role="tab" type="button" aria-selected="${i===si}" data-s="${i}">${s.k} · ${s.name}</button>`).join('')}
+function drawScript(){const s=SCRIPTS[si];$('sTitle').textContent=`Script ${s.k}: ${s.name}`;
+  $('sMeta').innerHTML=`<span>${s.fmt}</span><span>Persona: ${s.who}</span><span>Length: ${s.len}</span>`;
+  $('sBody').innerHTML=s.sc.map((r,i)=>`<tr data-r="${i}" tabindex="0"><td>${fmtT(r[0],r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('');
+  $('sNotes').innerHTML=`<b>Creator notes:</b> ${esc(s.notes)}`;$('bar').innerHTML=s.sc.map(()=>'<i></i>').join('');show(0)}
+function show(i){const s=SCRIPTS[si];sc=i;const r=s.sc[i];$('shot').textContent='🎥 '+r[2];$('ost').textContent=r[4];$('vo').textContent='“'+r[3]+'”';
+  [...$('bar').children].forEach((b,j)=>b.classList.toggle('on',j<=i));[...$('sBody').children].forEach((tr,j)=>tr.classList.toggle('on',j===i))}
+function stop(){clearTimeout(timer);timer=null;$('play').textContent='▶ Play'}
+function step(){const s=SCRIPTS[si];const r=s.sc[sc];timer=setTimeout(()=>{if(sc<s.sc.length-1){show(sc+1);step()}else stop()},Math.max(1800,(r[1]-r[0])*450))}
+$('play').addEventListener('click',()=>{if(timer){stop();return}if(sc>=SCRIPTS[si].sc.length-1)show(0);$('play').textContent='❚❚ Pause';step()});
+$('restart').addEventListener('click',()=>{stop();show(0)});
+$('sTabs').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){stop();si=+b.dataset.s;drawTabs();drawScript()}});
+$('sBody').addEventListener('click',e=>{const tr=e.target.closest('[data-r]');if(tr){stop();show(+tr.dataset.r)}});
+$('sBody').addEventListener('keydown',e=>{if(e.key==='Enter'){const tr=e.target.closest('[data-r]');if(tr){stop();show(+tr.dataset.r)}}});
+drawTabs();drawScript();
+
+// Platforms
+let pi=0;
+function drawPlat(){$('pTabs').innerHTML=PLAT.map((p,i)=>`<button class="chip" role="tab" type="button" aria-selected="${i===pi}" data-p="${i}">${p.name}</button>`).join('');
+  const p=PLAT[pi];$('pBody').innerHTML=`<div class="card"><h3>${p.name}</h3><dl class="kv"><div><dt>Format</dt><dd>${esc(p.fmt)}</dd></div><div><dt>CTA placement</dt><dd>${esc(p.place)}</dd></div></dl></div>
+  <div class="card"><h3>Captions &amp; hashtags</h3><div class="cap"><div class="h">Short caption ${copyBtn(p.short)}</div><p>${esc(p.short)}</p></div><div class="cap"><div class="h">Story caption ${copyBtn(p.story)}</div><p>${esc(p.story)}</p></div><div class="cap"><div class="h">Hashtags ${copyBtn(p.tags)}</div><div class="tags">${p.tags.split(' ').map(t=>`<span>${t}</span>`).join('')}</div></div></div>`}
+$('pTabs').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){pi=+b.dataset.p;drawPlat()}});drawPlat();
+
+// CTAs
+$('ctaList').innerHTML=CTAS.map(c=>`<div class="cta"><div><small>${c[0]}</small><span>${esc(c[1])}</span></div>${copyBtn(c[1])}</div>`).join('');
+</script>
+</body>
+</html>
